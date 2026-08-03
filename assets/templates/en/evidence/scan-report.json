@@ -1,0 +1,5 @@
+{
+  "schema_version": "1.0",
+  "status": "not-run",
+  "instructions": "Run scripts/scan_repository.py to replace this file."
+}

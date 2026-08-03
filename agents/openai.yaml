@@ -1,0 +1,13 @@
+interface:
+  display_name: 项目重建规格
+  short_description: 将源码仓库转换为证据可追溯的 clean-room 重建规格。
+  default_prompt: 分析当前本地源码仓库，并在 docs/reconstruction/ 下生成完整的简体中文项目重建规格文档。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

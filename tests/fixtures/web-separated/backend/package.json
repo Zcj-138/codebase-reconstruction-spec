@@ -1,0 +1,1 @@
+{"name":"backend","scripts":{"dev":"node src/server.js","test":"node --test","lint":"eslint ."},"dependencies":{"express":"4.19.2"}}

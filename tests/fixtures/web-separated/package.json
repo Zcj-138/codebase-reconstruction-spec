@@ -1,0 +1,1 @@
+{"name":"web-separated","private":true,"workspaces":["frontend","backend"],"scripts":{"build":"npm -ws run build","test":"npm -ws test","lint":"npm -ws run lint"},"packageManager":"npm@10.8.2"}

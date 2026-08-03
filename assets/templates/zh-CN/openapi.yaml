@@ -1,0 +1,8 @@
+openapi: 3.1.0
+info:
+  title: 项目重建 API 契约
+  version: 0.0.0
+  description: 只能使用有源码、配置、测试或安全运行结果支持的内容替换占位符。
+paths: {}
+components:
+  schemas: {}
